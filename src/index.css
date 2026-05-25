@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Press+Start+2P&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-neo-bg text-neo-black font-sans min-h-screen overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .neo-box {
+    @apply border-3 border-neo-black bg-white shadow-brutal transition-transform duration-200;
+  }
+  .neo-btn {
+    @apply border-3 border-neo-black font-mono font-bold px-4 py-2 shadow-brutal active:shadow-none active:translate-x-[4px] active:translate-y-[4px] transition-all duration-75;
+  }
+  .neo-input {
+    @apply border-3 border-neo-black bg-white px-4 py-2 font-mono shadow-brutal-sm focus:outline-none focus:ring-2 focus:ring-neo-pink;
+  }
+  .neo-badge {
+    @apply border-2 border-neo-black font-mono text-xs px-2 py-1 shadow-brutal-sm inline-block;
+  }
+}
